@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+}
+
+.dashboard {
+  width: 420px;
+  margin: 60px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logout {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.add-box {
+  display: flex;
+  margin: 20px 0;
+}
+
+.add-box input {
+  flex: 1;
+  padding: 8px;
+}
+
+.add-box button {
+  padding: 8px 12px;
+}
+
+li {
+  list-style: none;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
